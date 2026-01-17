@@ -1,0 +1,1 @@
+This project is for playwright testing for https://practicesoftwaretesting.com/
